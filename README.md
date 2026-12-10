@@ -31,4 +31,4 @@ The build must pass before you submit. It fails until every TODO in `app/` is do
 - `public/images/`: the menu images (do not change)
 - `app/fonts/`: the font file and its licence (do not change)
 
-Add `Live URL: <your URL>` at the top of this README once your app is deployed.
+Add `https://vercel.com/new/aryan-babb/success?auto-redirect=true&developer-id=&external-id=&redirect-url=&branch=master&deploymentUrl=campus-cafe-aryan-fyf7q0o0w-aryan-babb.vercel.app&projectName=campus-cafe-aryan&s=https%3A%2F%2Fgithub.com%2Faryans26300638-coder%2Fcampus-cafe-aryan&gitOrgLimit=&hasTrialAvailable=1&totalProjects=1&flow-id=W2vZ451PSDIIWMBv3bq69&teamSlug=aryan-babb` at the top of this README once your app is deployed.
